@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="54" viewBox="0 0 1200 54" fill="none">
+  <defs>
+    <linearGradient id="hGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"><animate attributeName="stop-color" values="#10b981;#00f5ff;#a855f7;#ec4899;#10b981" dur="6s" repeatCount="indefinite"/></stop>
+      <stop offset="55%" stop-color="#00f5ff"><animate attributeName="stop-color" values="#00f5ff;#a855f7;#ec4899;#10b981;#00f5ff" dur="6s" repeatCount="indefinite"/></stop>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hSheen2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00f5ff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="hGlow2" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="hClip2"><rect x="4" y="4" width="1192" height="46" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#hClip2)">
+    <rect x="4" y="4" width="1192" height="46" fill="#060714"/>
+    <rect x="4" y="4" width="6" height="46" fill="#10b981"/>
+    <rect x="-260" y="4" width="240" height="46" fill="url(#hSheen2)" transform="skewX(-20)">
+      <animate attributeName="x" values="-260;1320;-260" dur="7s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="34" cy="27" r="4.5" fill="#10b981" filter="url(#hGlow2)">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="1.9s" repeatCount="indefinite"/>
+    </circle>
+    <text x="52" y="32" font-family="'JetBrains Mono', Consolas, monospace" font-size="14" font-weight="700" letter-spacing="2.5" fill="#6ee7b7">02 //</text>
+    <text x="114" y="32" font-family="'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="800" letter-spacing="2.2" fill="#f1f5f9">TECH STACK &amp; SIGNAL</text>
+    <line x1="396" y1="27" x2="1156" y2="27" stroke="url(#hGrad2)" stroke-width="1.6"/>
+    <circle cy="27" r="3" fill="#00f5ff" filter="url(#hGlow2)">
+      <animate attributeName="cx" values="1156;396" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1174" y="31" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#6ee7b7" letter-spacing="1.5">ARSENAL</text>
+  </g>
+  <rect x="4" y="4" width="1192" height="46" rx="12" stroke="url(#hGrad2)" stroke-width="1.2" fill="none" opacity="0.75"/>
+</svg>
