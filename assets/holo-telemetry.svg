@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="226" viewBox="0 0 1200 226" fill="none">
+  <defs>
+    <linearGradient id="bgTel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05060f"/>
+      <stop offset="50%" stop-color="#09071a"/>
+      <stop offset="100%" stop-color="#040d13"/>
+    </linearGradient>
+    <linearGradient id="borderTel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5ff">
+        <animate attributeName="stop-color" values="#00f5ff;#a855f7;#ec4899;#10b981;#00f5ff" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#a855f7">
+        <animate attributeName="stop-color" values="#a855f7;#ec4899;#10b981;#00f5ff;#a855f7" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#10b981">
+        <animate attributeName="stop-color" values="#10b981;#00f5ff;#a855f7;#ec4899;#10b981" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="waveCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00f5ff" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5ff"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="barGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#00f5ff"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <filter id="glowTel" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .hd { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 12px; font-weight: 700; letter-spacing: 2px; }
+      .lbl { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #f1f5f9; }
+      .subLbl { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect x="4" y="4" width="1192" height="218" rx="18" fill="url(#bgTel)" stroke="url(#borderTel)" stroke-width="1.8"/>
+
+  <!-- Subtle top header -->
+  <circle cx="34" cy="30" r="4" fill="#00f5ff" filter="url(#glowTel)">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="48" y="34" class="hd" fill="#67e8f9">ARCHITECTURE &amp; STACK SIGNAL // LIVE TELEMETRY</text>
+  <text x="1164" y="34" text-anchor="end" class="hd" fill="#c4b5fd" opacity="0.8">MERN · NEXT.JS · AI</text>
+  <line x1="28" y1="48" x2="1172" y2="48" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- 2-column animated holographic stack tracks (NO fake percentages!) -->
+  <!-- Column 1 -->
+  <g transform="translate(36, 72)">
+    <text x="0" y="0" class="lbl">Frontend Architecture</text>
+    <text x="530" y="0" text-anchor="end" class="subLbl" fill="#67e8f9">React 19 · Next.js 16 · TS</text>
+    <rect x="0" y="10" width="530" height="8" rx="4" fill="#0f172a"/>
+    <rect x="0" y="10" width="530" height="8" rx="4" fill="url(#barGrad)" opacity="0.28"/>
+    <rect x="0" y="10" width="130" height="8" rx="4" fill="#00f5ff" filter="url(#glowTel)">
+      <animate attributeName="x" values="0;400;0" dur="3.4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <g transform="translate(36, 122)">
+    <text x="0" y="0" class="lbl">Real-Time &amp; Backend</text>
+    <text x="530" y="0" text-anchor="end" class="subLbl" fill="#a7f3d0">Node · Express · Socket.io</text>
+    <rect x="0" y="10" width="530" height="8" rx="4" fill="#0f172a"/>
+    <rect x="0" y="10" width="530" height="8" rx="4" fill="url(#barGrad2)" opacity="0.28"/>
+    <rect x="0" y="10" width="150" height="8" rx="4" fill="#10b981" filter="url(#glowTel)">
+      <animate attributeName="x" values="380;0;380" dur="3.9s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <g transform="translate(36, 172)">
+    <text x="0" y="0" class="lbl">Databases &amp; ORM</text>
+    <text x="530" y="0" text-anchor="end" class="subLbl" fill="#e9d5ff">Prisma · MongoDB · Postgres</text>
+    <rect x="0" y="10" width="530" height="8" rx="4" fill="#0f172a"/>
+    <rect x="0" y="10" width="530" height="8" rx="4" fill="url(#barGrad)" opacity="0.28"/>
+    <rect x="0" y="10" width="120" height="8" rx="4" fill="#a855f7" filter="url(#glowTel)">
+      <animate attributeName="x" values="0;410;0" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Column 2 -->
+  <g transform="translate(634, 72)">
+    <text x="0" y="0" class="lbl">Generative AI &amp; LLMs</text>
+    <text x="530" y="0" text-anchor="end" class="subLbl" fill="#fbcfe8">Vercel AI SDK · OpenRouter</text>
+    <rect x="0" y="10" width="530" height="8" rx="4" fill="#0f172a"/>
+    <rect x="0" y="10" width="530" height="8" rx="4" fill="url(#barGrad)" opacity="0.28"/>
+    <rect x="0" y="10" width="140" height="8" rx="4" fill="#ec4899" filter="url(#glowTel)">
+      <animate attributeName="x" values="390;0;390" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <g transform="translate(634, 122)">
+    <text x="0" y="0" class="lbl">State, Motion &amp; UI</text>
+    <text x="530" y="0" text-anchor="end" class="subLbl" fill="#67e8f9">Zustand · Query · Tailwind v4</text>
+    <rect x="0" y="10" width="530" height="8" rx="4" fill="#0f172a"/>
+    <rect x="0" y="10" width="530" height="8" rx="4" fill="url(#barGrad2)" opacity="0.28"/>
+    <rect x="0" y="10" width="135" height="8" rx="4" fill="#00f5ff" filter="url(#glowTel)">
+      <animate attributeName="x" values="0;395;0" dur="3.7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <g transform="translate(634, 172)">
+    <text x="0" y="0" class="lbl">Security, Payments &amp; Cloud</text>
+    <text x="530" y="0" text-anchor="end" class="subLbl" fill="#a7f3d0">JWT · RBAC · Razorpay · Vercel</text>
+    <rect x="0" y="10" width="530" height="8" rx="4" fill="#0f172a"/>
+    <rect x="0" y="10" width="530" height="8" rx="4" fill="url(#barGrad2)" opacity="0.28"/>
+    <rect x="0" y="10" width="145" height="8" rx="4" fill="#10b981" filter="url(#glowTel)">
+      <animate attributeName="x" values="385;0;385" dur="4.4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Subtle pulsing center separator line -->
+  <line x1="600" y1="62" x2="600" y2="192" stroke="url(#waveCyan)" stroke-width="1.2"/>
+</svg>

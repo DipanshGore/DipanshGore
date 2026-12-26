@@ -1,0 +1,231 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" fill="none">
+  <defs>
+    <linearGradient id="bgDeck" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05060f"/>
+      <stop offset="50%" stop-color="#0a081c"/>
+      <stop offset="100%" stop-color="#040d13"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#0b0f1e" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="prism1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f5ff">
+        <animate attributeName="stop-color" values="#00f5ff;#a855f7;#10b981;#00f5ff" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#a855f7">
+        <animate attributeName="stop-color" values="#a855f7;#ec4899;#00f5ff;#a855f7" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="prism2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981">
+        <animate attributeName="stop-color" values="#10b981;#00f5ff;#a855f7;#10b981" dur="6.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#00f5ff">
+        <animate attributeName="stop-color" values="#00f5ff;#10b981;#ec4899;#00f5ff" dur="6.5s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="prism3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899">
+        <animate attributeName="stop-color" values="#ec4899;#a855f7;#00f5ff;#ec4899" dur="5.8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#00f5ff">
+        <animate attributeName="stop-color" values="#00f5ff;#ec4899;#10b981;#00f5ff" dur="5.8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="prism4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7">
+        <animate attributeName="stop-color" values="#a855f7;#10b981;#00f5ff;#a855f7" dur="7s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#10b981">
+        <animate attributeName="stop-color" values="#10b981;#ec4899;#a855f7;#10b981" dur="7s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="sheenDeck" x1="0%" y1="0%" x2="100%" y2="20%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#00f5ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.13"/>
+      <stop offset="55%" stop-color="#ec4899" stop-opacity="0.08"/>
+      <stop offset="60%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glowCard" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="deckClip">
+      <rect x="4" y="4" width="1192" height="422" rx="18"/>
+    </clipPath>
+    <style>
+      .ct { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 22px; font-weight: 800; letter-spacing: 0.4px; }
+      .cs { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11.5px; letter-spacing: 0.5px; }
+      .cd { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; fill: #cbd5e1; }
+      .cm { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11.5px; font-weight: 700; }
+      .spinOrbit { transform-origin: 54px 54px; animation: rot 8s linear infinite; }
+      @keyframes rot { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#deckClip)">
+    <rect x="4" y="4" width="1192" height="422" fill="url(#bgDeck)"/>
+
+    <!-- CARD 1: ORBITCHAT -->
+    <g transform="translate(26, 22)">
+      <rect width="560" height="184" rx="16" fill="url(#cardBg)" stroke="url(#prism1)" stroke-width="1.8"/>
+      <!-- Spinning orbit icon -->
+      <circle cx="54" cy="54" r="24" fill="#00f5ff" fill-opacity="0.1" stroke="#00f5ff" stroke-opacity="0.5"/>
+      <g class="spinOrbit">
+        <ellipse cx="54" cy="54" rx="22" ry="9" stroke="#00f5ff" stroke-width="1.4" fill="none"/>
+        <circle cx="76" cy="54" r="3" fill="#ec4899" filter="url(#glowCard)"/>
+      </g>
+      <circle cx="54" cy="54" r="5" fill="#00f5ff" filter="url(#glowCard)"/>
+
+      <text x="94" y="48" class="ct" fill="#e0f2fe">OrbitChat</text>
+      <text x="94" y="69" class="cs" fill="#67e8f9">NEXT.JS 16 · SOCKET.IO · PRISMA · AI SDK</text>
+
+      <!-- Live status badge -->
+      <rect x="444" y="28" width="94" height="24" rx="12" fill="#00f5ff" fill-opacity="0.14" stroke="#00f5ff" stroke-opacity="0.6"/>
+      <circle cx="460" cy="40" r="3.5" fill="#00f5ff">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="498" y="44" text-anchor="middle" class="cs" fill="#a5f3fc" font-weight="700">REAL-TIME</text>
+
+      <text x="30" y="106" class="cd">Cosmic messaging platform with OrbitBot AI copilot, dual-layer auth,</text>
+      <text x="30" y="125" class="cd">voice notes, planetary channels &amp; 15 MB media uploads.</text>
+
+      <!-- Animated telemetry pills -->
+      <rect x="30" y="142" width="120" height="26" rx="8" fill="#00f5ff" fill-opacity="0.12" stroke="#00f5ff" stroke-opacity="0.4"/>
+      <text x="90" y="159" text-anchor="middle" class="cm" fill="#67e8f9">14 WS EVENTS</text>
+
+      <rect x="160" y="142" width="122" height="26" rx="8" fill="#a855f7" fill-opacity="0.14" stroke="#a855f7" stroke-opacity="0.45"/>
+      <text x="221" y="159" text-anchor="middle" class="cm" fill="#e9d5ff">15–35ms LAG</text>
+
+      <rect x="292" y="142" width="118" height="26" rx="8" fill="#ec4899" fill-opacity="0.14" stroke="#ec4899" stroke-opacity="0.45"/>
+      <text x="351" y="159" text-anchor="middle" class="cm" fill="#fbcfe8">AI ~2s SUM</text>
+
+      <rect x="420" y="142" width="118" height="26" rx="8" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.45"/>
+      <text x="479" y="159" text-anchor="middle" class="cm" fill="#a7f3d0">28 REST API</text>
+    </g>
+
+    <!-- CARD 2: AGRIZONE -->
+    <g transform="translate(614, 22)">
+      <rect width="560" height="184" rx="16" fill="url(#cardBg)" stroke="url(#prism2)" stroke-width="1.8"/>
+      <!-- Pulsing ecosystem node icon -->
+      <circle cx="54" cy="54" r="24" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.5"/>
+      <circle cx="54" cy="54" r="14" stroke="#10b981" stroke-width="1.4" fill="none">
+        <animate attributeName="r" values="10;20;10" dur="2.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.9;0.15;0.9" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <polygon points="54,39 67,54 54,69 41,54" fill="#10b981" fill-opacity="0.35" stroke="#6ee7b7" stroke-width="1.4"/>
+
+      <text x="94" y="48" class="ct" fill="#d1fae5">AgriZONE</text>
+      <text x="94" y="69" class="cs" fill="#6ee7b7">REACT 19 · EXPRESS · MONGODB · RAZORPAY</text>
+
+      <rect x="444" y="28" width="94" height="24" rx="12" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-opacity="0.6"/>
+      <circle cx="460" cy="40" r="3.5" fill="#10b981">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="498" y="44" text-anchor="middle" class="cs" fill="#a7f3d0" font-weight="700">MERN FULL</text>
+
+      <text x="30" y="106" class="cd">Farm-to-consumer marketplace with HMAC-SHA256 verified Razorpay</text>
+      <text x="30" y="125" class="cd">payments, atomic stock rollback, 3-role RBAC &amp; Cloudinary pipeline.</text>
+
+      <rect x="30" y="142" width="118" height="26" rx="8" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.45"/>
+      <text x="89" y="159" text-anchor="middle" class="cm" fill="#a7f3d0">10 PAGES</text>
+
+      <rect x="158" y="142" width="118" height="26" rx="8" fill="#00f5ff" fill-opacity="0.12" stroke="#00f5ff" stroke-opacity="0.4"/>
+      <text x="217" y="159" text-anchor="middle" class="cm" fill="#67e8f9">28 REST API</text>
+
+      <rect x="286" y="142" width="124" height="26" rx="8" fill="#a855f7" fill-opacity="0.14" stroke="#a855f7" stroke-opacity="0.45"/>
+      <text x="348" y="159" text-anchor="middle" class="cm" fill="#e9d5ff">3-ROLE RBAC</text>
+
+      <rect x="420" y="142" width="118" height="26" rx="8" fill="#ec4899" fill-opacity="0.14" stroke="#ec4899" stroke-opacity="0.45"/>
+      <text x="479" y="159" text-anchor="middle" class="cm" fill="#fbcfe8">-95% VIDEO</text>
+    </g>
+
+    <!-- CARD 3: PRODUCT ADMIN DASHBOARD -->
+    <g transform="translate(26, 224)">
+      <rect width="560" height="184" rx="16" fill="url(#cardBg)" stroke="url(#prism3)" stroke-width="1.8"/>
+      <!-- Animated equalizer telemetry icon -->
+      <circle cx="54" cy="54" r="24" fill="#ec4899" fill-opacity="0.12" stroke="#ec4899" stroke-opacity="0.5"/>
+      <rect x="40" y="50" width="5" height="14" rx="2" fill="#00f5ff">
+        <animate attributeName="height" values="8;20;10;18;8" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="56;44;54;46;56" dur="1.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="48" y="44" width="5" height="20" rx="2" fill="#ec4899">
+        <animate attributeName="height" values="20;10;22;12;20" dur="1.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="44;54;42;52;44" dur="1.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="56" y="48" width="5" height="16" rx="2" fill="#a855f7">
+        <animate attributeName="height" values="12;22;8;20;12" dur="2.1s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="52;42;56;44;52" dur="2.1s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="64" y="52" width="5" height="12" rx="2" fill="#10b981">
+        <animate attributeName="height" values="16;8;18;10;16" dur="1.7s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="48;56;46;54;48" dur="1.7s" repeatCount="indefinite"/>
+      </rect>
+
+      <text x="94" y="48" class="ct" fill="#fce7f3">Product Admin Dashboard</text>
+      <text x="94" y="69" class="cs" fill="#f9a8d4">NEXT.JS APP ROUTER · TAILWIND · AXIOS</text>
+
+      <rect x="444" y="28" width="94" height="24" rx="12" fill="#ec4899" fill-opacity="0.14" stroke="#ec4899" stroke-opacity="0.6"/>
+      <text x="491" y="44" text-anchor="middle" class="cs" fill="#fbcfe8" font-weight="700">CRUD UI</text>
+
+      <text x="30" y="106" class="cd">Deep-link-stable catalog console with two-way synced URL params,</text>
+      <text x="30" y="125" class="cd">AbortController race-condition prevention &amp; optimistic React state.</text>
+
+      <rect x="30" y="142" width="122" height="26" rx="8" fill="#ec4899" fill-opacity="0.14" stroke="#ec4899" stroke-opacity="0.45"/>
+      <text x="91" y="159" text-anchor="middle" class="cm" fill="#fbcfe8">194 ITEMS</text>
+
+      <rect x="162" y="142" width="118" height="26" rx="8" fill="#a855f7" fill-opacity="0.14" stroke="#a855f7" stroke-opacity="0.45"/>
+      <text x="221" y="159" text-anchor="middle" class="cm" fill="#e9d5ff">24 CATS</text>
+
+      <rect x="290" y="142" width="118" height="26" rx="8" fill="#00f5ff" fill-opacity="0.12" stroke="#00f5ff" stroke-opacity="0.4"/>
+      <text x="349" y="159" text-anchor="middle" class="cm" fill="#67e8f9">5 URL PARAMS</text>
+
+      <rect x="418" y="142" width="120" height="26" rx="8" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.45"/>
+      <text x="478" y="159" text-anchor="middle" class="cm" fill="#a7f3d0">400ms DEBOUNCE</text>
+    </g>
+
+    <!-- CARD 4: NEXT.JS PORTFOLIO -->
+    <g transform="translate(614, 224)">
+      <rect width="560" height="184" rx="16" fill="url(#cardBg)" stroke="url(#prism4)" stroke-width="1.8"/>
+      <!-- Animated circuit trace icon -->
+      <circle cx="54" cy="54" r="24" fill="#a855f7" fill-opacity="0.12" stroke="#a855f7" stroke-opacity="0.5"/>
+      <path d="M40 62 L49 53 L56 59 L68 45" stroke="#c4b5fd" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="60" stroke-dashoffset="0">
+        <animate attributeName="stroke-dashoffset" values="60;0;0;-60" dur="3.2s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="68" cy="45" r="3" fill="#10b981" filter="url(#glowCard)"/>
+      <circle cx="40" cy="62" r="2.5" fill="#00f5ff" filter="url(#glowCard)"/>
+
+      <text x="94" y="48" class="ct" fill="#ede9fe">Next.js Portfolio</text>
+      <text x="94" y="69" class="cs" fill="#c4b5fd">NEXT.JS · TYPESCRIPT · TAILWIND CSS</text>
+
+      <rect x="444" y="28" width="94" height="24" rx="12" fill="#a855f7" fill-opacity="0.14" stroke="#a855f7" stroke-opacity="0.6"/>
+      <text x="491" y="44" text-anchor="middle" class="cs" fill="#e9d5ff" font-weight="700">SHOWCASE</text>
+
+      <text x="30" y="106" class="cd">High-performance Full-Stack Engineering portfolio featuring an</text>
+      <text x="30" y="125" class="cd">Emerald/Zinc dark theme, SVG circuit animations &amp; bento-grid UI.</text>
+
+      <rect x="30" y="142" width="122" height="26" rx="8" fill="#a855f7" fill-opacity="0.14" stroke="#a855f7" stroke-opacity="0.45"/>
+      <text x="91" y="159" text-anchor="middle" class="cm" fill="#e9d5ff">BENTO GRID</text>
+
+      <rect x="162" y="142" width="118" height="26" rx="8" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.45"/>
+      <text x="221" y="159" text-anchor="middle" class="cm" fill="#a7f3d0">CUSTOM SVGs</text>
+
+      <rect x="290" y="142" width="118" height="26" rx="8" fill="#00f5ff" fill-opacity="0.12" stroke="#00f5ff" stroke-opacity="0.4"/>
+      <text x="349" y="159" text-anchor="middle" class="cm" fill="#67e8f9">DARK MODE</text>
+
+      <rect x="418" y="142" width="120" height="26" rx="8" fill="#ec4899" fill-opacity="0.14" stroke="#ec4899" stroke-opacity="0.45"/>
+      <text x="478" y="159" text-anchor="middle" class="cm" fill="#fbcfe8">TYPESCRIPT</text>
+    </g>
+
+    <!-- Diagonal iridescent sheen sweep across whole deck -->
+    <rect x="-450" y="-60" width="420" height="580" fill="url(#sheenDeck)" transform="skewX(-20)">
+      <animate attributeName="x" values="-450;1650;-450" dur="9s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
