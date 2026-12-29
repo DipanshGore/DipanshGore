@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292" fill="none" role="img" aria-label="Profile summary and specification sheet">
+  
+  <rect x="0.5" y="0.5" width="1199" height="291" rx="3" fill="#111114" stroke="#232329" stroke-width="1"/>
+  <line x1="600" y1="0" x2="600" y2="292" stroke="#232329" stroke-width="1"/>
+  <g stroke="#3A3A44" stroke-width="1" opacity="0.85"><line x1="595" y1="0" x2="605" y2="0"/><line x1="600" y1="-5" x2="600" y2="5"/></g>
+  <g stroke="#3A3A44" stroke-width="1" opacity="0.85"><line x1="595" y1="292" x2="605" y2="292"/><line x1="600" y1="287" x2="600" y2="297"/></g>
+
+  <!-- Left Editorial Statement -->
+  <text x="48" y="42" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10" font-weight="600" fill="#34D399" letter-spacing="2">EDITORIAL NOTE</text>
+  <text x="48" y="84" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="23" font-weight="600" fill="#F4F4F5" letter-spacing="-0.4">Engineering resilient systems</text>
+  <text x="48" y="114" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="23" font-weight="600" fill="#F4F4F5" letter-spacing="-0.4">with disciplined clarity.</text>
+
+  <text x="48" y="156" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#A1A1AA">Specializing in Next.js (App Router), React 19, Node.js, TypeScript,</text>
+  <text x="48" y="178" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#A1A1AA">and real-time WebSocket architectures. Experienced building end-to-end</text>
+  <text x="48" y="200" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#A1A1AA">client-server systems, LLM features via Vercel AI SDK &amp; OpenRouter,</text>
+  <text x="48" y="222" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#A1A1AA">and cloud deployments across Vercel and Render.</text>
+
+  <line x1="48" y1="248" x2="552" y2="248" stroke="#19191E" stroke-width="1"/>
+  <text x="48" y="270" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10" fill="#71717A" letter-spacing="1.6">FOCUS //</text>
+  <text x="122" y="270" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10" fill="#F4F4F5" letter-spacing="1">LOW-LATENCY WS · HARDENED AUTH · AI COPILOTS</text>
+
+  <!-- Right Specification Sheet -->
+    <text x="648" y="38" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10" font-weight="600" fill="#71717A" letter-spacing="1.6">NAME</text>    <text x="790" y="38" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#F4F4F5">Dipansh Bhaskar Gore</text>
+    <line x1="648" y1="51" x2="1152" y2="51" stroke="#19191E" stroke-width="1"/>
+    <text x="648" y="74" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10" font-weight="600" fill="#71717A" letter-spacing="1.6">ROLE</text>    <text x="790" y="74" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="500" fill="#F4F4F5">Full-Stack Software Engineer</text>
+    <line x1="648" y1="87" x2="1152" y2="87" stroke="#19191E" stroke-width="1"/>
+    <text x="648" y="110" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10" font-weight="600" fill="#71717A" letter-spacing="1.6">DEGREE</text>    <text x="790" y="110" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="500" fill="#F4F4F5">B.E. Computer Science &amp; Engg</text>
+    <line x1="648" y1="123" x2="1152" y2="123" stroke="#19191E" stroke-width="1"/>
+    <text x="648" y="146" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10" font-weight="600" fill="#71717A" letter-spacing="1.6">INSTITUTION</text>    <text x="790" y="146" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="500" fill="#F4F4F5">Sipna COET · May 2024 (8.5 / 10)</text>
+    <line x1="648" y1="159" x2="1152" y2="159" stroke="#19191E" stroke-width="1"/>
+    <text x="648" y="182" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10" font-weight="600" fill="#71717A" letter-spacing="1.6">EXPERIENCE</text>    <text x="790" y="182" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="500" fill="#F4F4F5">Web Dev Intern · JK Innovative (2022)</text>
+    <line x1="648" y1="195" x2="1152" y2="195" stroke="#19191E" stroke-width="1"/>
+    <text x="648" y="218" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10" font-weight="600" fill="#71717A" letter-spacing="1.6">LOCATION</text>    <text x="790" y="218" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="500" fill="#F4F4F5">Maharashtra, India · Open to Relocate</text>
+    <line x1="648" y1="231" x2="1152" y2="231" stroke="#19191E" stroke-width="1"/>
+    <text x="648" y="254" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10" font-weight="600" fill="#71717A" letter-spacing="1.6">STATUS</text>    <text x="790" y="254" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#34D399">Available for Full-Time Roles</text>
+</svg>

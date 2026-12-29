@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="148" viewBox="0 0 1200 148" fill="none" role="img" aria-label="Let&apos;s build something enduring">
+  
+  <rect x="0.5" y="0.5" width="1199" height="147" rx="3" fill="#FFFFFF" stroke="#DCDCD6" stroke-width="1"/>
+  <line x1="0" y1="42" x2="1200" y2="42" stroke="#E8E8E2" stroke-width="1"/>
+  <text x="48" y="26" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#71717A" letter-spacing="2">COLOPHON // END OF INDEX</text>
+  <text x="1152" y="26" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="9.5" fill="#047857" letter-spacing="1.8">OPEN TO FULL-STACK ROLES</text>
+
+  <text x="48" y="96" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="28" font-weight="700" fill="#09090B" letter-spacing="-0.6">Let&apos;s build something enduring<tspan fill="#059669">.</tspan></text>
+  <text x="48" y="122" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11" fill="#52525B" letter-spacing="1">DGORE7078@GMAIL.COM  ·  MAHARASHTRA, INDIA (OPEN TO RELOCATE)</text>
+
+  <text x="1152" y="94" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#09090B" letter-spacing="1.8">DIPANSH GORE</text>
+  <text x="1152" y="114" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="9.5" fill="#71717A" letter-spacing="1.6">2026 EDITION · MERN &amp; NEXT.JS</text>
+</svg>

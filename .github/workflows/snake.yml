@@ -1,4 +1,4 @@
-name: Generate Holographic Contribution Snake
+name: Generate Contribution Snake
 
 on:
   schedule:
@@ -20,17 +20,18 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate holographic snake SVG
+      - name: Generate theme-matched contribution snakes
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake-holo.svg?color_snake=#00f5ff&color_dots=#0f172a,#0e7490,#7c3aed,#ec4899,#10b981
+            dist/github-snake-dark.svg?color_snake=#10b981&color_dots=#16161a,#064e3b,#047857,#10b981,#6ee7b7
+            dist/github-snake-light.svg?color_snake=#059669&color_dots=#ececee,#a7f3d0,#34d399,#059669,#064e3b
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Push snake SVG to output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+      - name: Push snake SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist

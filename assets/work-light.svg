@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="502" viewBox="0 0 1200 502" fill="none" role="img" aria-label="Selected work: OrbitChat, AgriZONE, Product Admin Dashboard">
+  
+  <!-- CASE 01 (FEATURED): ORBITCHAT -->
+  <g>
+    <rect x="0.5" y="0.5" width="1199" height="231" rx="3" fill="#FFFFFF" stroke="#DCDCD6" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="4" height="231" fill="#059669"/>
+    <text x="48" y="34" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10" font-weight="600" fill="#047857" letter-spacing="2">CASE 01 — FEATURED</text>
+    <text x="1152" y="34" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10" fill="#71717A" letter-spacing="1.8">NOVEMBER 2026</text>
+
+    <text x="48" y="76" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="30" font-weight="700" fill="#09090B" letter-spacing="-0.8">OrbitChat</text>
+    <text x="202" y="76" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18" font-weight="400" fill="#71717A">— Real-Time Messaging &amp; AI Platform</text>
+    <text x="1152" y="74" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" fill="#52525B" letter-spacing="0.8">NEXT.JS 16 · TYPESCRIPT · SOCKET.IO · PRISMA · AI SDK</text>
+
+    <text x="48" y="114" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#52525B">End-to-end real-time messaging platform featuring OrbitBot AI summarization (Vercel AI SDK + OpenRouter GPT-4o-mini),</text>
+    <text x="48" y="135" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#52525B">dual-layer cross-origin auth (HTTP-only cookies + Bearer token), cursor pagination, voice notes &amp; 15 MB media uploads.</text>
+
+    <line x1="48" y1="152" x2="1152" y2="152" stroke="#E8E8E2" stroke-width="1"/>
+    <text x="48" y="180" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#09090B" letter-spacing="-0.6">15–35ms</text>    <text x="48" y="200" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="9.5" fill="#71717A" letter-spacing="1.6">WS RELAY LATENCY</text>
+    <line x1="324" y1="158" x2="324" y2="206" stroke="#E8E8E2" stroke-width="1"/>
+    <text x="348" y="180" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#09090B" letter-spacing="-0.6">14 EVENTS</text>    <text x="348" y="200" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="9.5" fill="#71717A" letter-spacing="1.6">4 ROOM TYPES</text>
+    <line x1="600" y1="158" x2="600" y2="206" stroke="#E8E8E2" stroke-width="1"/>
+    <text x="624" y="180" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#09090B" letter-spacing="-0.6">~2s AI</text>    <text x="624" y="200" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="9.5" fill="#71717A" letter-spacing="1.6">&lt;10ms FALLBACK</text>
+    <line x1="876" y1="158" x2="876" y2="206" stroke="#E8E8E2" stroke-width="1"/>
+    <text x="900" y="180" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#09090B" letter-spacing="-0.6">28 APIs</text>    <text x="900" y="200" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="9.5" fill="#71717A" letter-spacing="1.6">6 PRISMA TABLES</text>
+  </g>
+
+  <!-- CASE 02: AGRIZONE -->
+  <g>
+    <rect x="0.5" y="252.5" width="589" height="249" rx="3" fill="#FFFFFF" stroke="#DCDCD6" stroke-width="1"/>
+    <text x="36" y="286" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10" font-weight="600" fill="#047857" letter-spacing="2">CASE 02</text>
+    <text x="554" y="286" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10" fill="#71717A" letter-spacing="1.6">JUL 2025 – NOV 2026</text>
+
+    <text x="36" y="324" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="24" font-weight="700" fill="#09090B" letter-spacing="-0.5">AgriZONE</text>
+    <text x="36" y="346" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10" fill="#52525B" letter-spacing="0.8">REACT 19 · NODE · EXPRESS · MONGODB · RAZORPAY</text>
+
+    <text x="36" y="382" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" fill="#52525B">Full-stack farm-to-consumer marketplace with HMAC-SHA256 verified</text>
+    <text x="36" y="402" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" fill="#52525B">Razorpay &amp; COD checkout, atomic $inc stock rollback &amp; Cloudinary media.</text>
+
+    <line x1="36" y1="420" x2="554" y2="420" stroke="#E8E8E2" stroke-width="1"/>
+    <text x="36" y="447" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="19" font-weight="700" fill="#09090B" letter-spacing="-0.4">28 APIs</text>    <text x="36" y="467" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="9" fill="#71717A" letter-spacing="1.4">4 MONGO SCHEMAS</text>
+    <line x1="209" y1="428" x2="209" y2="472" stroke="#E8E8E2" stroke-width="1"/>
+    <text x="229" y="447" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="19" font-weight="700" fill="#09090B" letter-spacing="-0.4">3-ROLE</text>    <text x="229" y="467" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="9" fill="#71717A" letter-spacing="1.4">JWT + RBAC</text>
+    <line x1="382" y1="428" x2="382" y2="472" stroke="#E8E8E2" stroke-width="1"/>
+    <text x="402" y="447" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="19" font-weight="700" fill="#09090B" letter-spacing="-0.4">~95%</text>    <text x="402" y="467" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="9" fill="#71717A" letter-spacing="1.4">VIDEO REDUCTION</text>
+  </g>
+
+  <!-- CASE 03: PRODUCT ADMIN DASHBOARD -->
+  <g>
+    <rect x="610.5" y="252.5" width="589" height="249" rx="3" fill="#FFFFFF" stroke="#DCDCD6" stroke-width="1"/>
+    <text x="646" y="286" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10" font-weight="600" fill="#047857" letter-spacing="2">CASE 03</text>
+    <text x="1164" y="286" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10" fill="#71717A" letter-spacing="1.6">SEPTEMBER 2026</text>
+
+    <text x="646" y="324" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="24" font-weight="700" fill="#09090B" letter-spacing="-0.5">Product Admin Dashboard</text>
+    <text x="646" y="346" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10" fill="#52525B" letter-spacing="0.8">NEXT.JS APP ROUTER · TAILWIND · AXIOS · VERCEL</text>
+
+    <text x="646" y="382" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" fill="#52525B">Deep-link-stable catalog console with two-way URL query-param sync,</text>
+    <text x="646" y="402" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" fill="#52525B">AbortController race prevention &amp; optimistic CRUD workflows.</text>
+
+    <line x1="646" y1="420" x2="1164" y2="420" stroke="#E8E8E2" stroke-width="1"/>
+    <text x="646" y="447" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="19" font-weight="700" fill="#09090B" letter-spacing="-0.4">194 ITEMS</text>    <text x="646" y="467" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="9" fill="#71717A" letter-spacing="1.4">24 CATEGORIES</text>
+    <line x1="819" y1="428" x2="819" y2="472" stroke="#E8E8E2" stroke-width="1"/>
+    <text x="839" y="447" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="19" font-weight="700" fill="#09090B" letter-spacing="-0.4">5 PARAMS</text>    <text x="839" y="467" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="9" fill="#71717A" letter-spacing="1.4">URL SYNCED</text>
+    <line x1="992" y1="428" x2="992" y2="472" stroke="#E8E8E2" stroke-width="1"/>
+    <text x="1012" y="447" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="19" font-weight="700" fill="#09090B" letter-spacing="-0.4">400ms</text>    <text x="1012" y="467" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="9" fill="#71717A" letter-spacing="1.4">DEBOUNCE + ABORT</text>
+  </g>
+</svg>

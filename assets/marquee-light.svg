@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="52" viewBox="0 0 1200 52" fill="none" role="img" aria-label="Core technologies ticker">
+  <defs>
+    <clipPath id="mqClip"><rect x="0" y="0" width="1200" height="52"/></clipPath>
+    <linearGradient id="mqFadeL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8F8F6" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#F8F8F6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mqFadeR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8F8F6" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#F8F8F6" stop-opacity="1"/>
+    </linearGradient>
+    <g id="mqRow">
+      <text x="80" y="30" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#52525B" letter-spacing="1.6">REACT 19</text>      <circle cx="160" cy="26.5" r="2" fill="#059669"/>
+      <text x="240" y="30" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#52525B" letter-spacing="1.6">NEXT.JS 16</text>      <circle cx="320" cy="26.5" r="2" fill="#059669"/>
+      <text x="400" y="30" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#52525B" letter-spacing="1.6">TYPESCRIPT</text>      <circle cx="480" cy="26.5" r="2" fill="#059669"/>
+      <text x="560" y="30" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#52525B" letter-spacing="1.6">PYTHON</text>      <circle cx="640" cy="26.5" r="2" fill="#059669"/>
+      <text x="720" y="30" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#52525B" letter-spacing="1.6">NODE.JS</text>      <circle cx="800" cy="26.5" r="2" fill="#059669"/>
+      <text x="880" y="30" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#52525B" letter-spacing="1.6">EXPRESS.JS</text>      <circle cx="960" cy="26.5" r="2" fill="#059669"/>
+      <text x="1040" y="30" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#52525B" letter-spacing="1.6">SOCKET.IO</text>      <circle cx="1120" cy="26.5" r="2" fill="#059669"/>
+      <text x="1200" y="30" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#52525B" letter-spacing="1.6">PRISMA ORM</text>      <circle cx="1280" cy="26.5" r="2" fill="#059669"/>
+      <text x="1360" y="30" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#52525B" letter-spacing="1.6">MONGODB</text>      <circle cx="1440" cy="26.5" r="2" fill="#059669"/>
+      <text x="1520" y="30" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#52525B" letter-spacing="1.6">POSTGRESQL</text>      <circle cx="1600" cy="26.5" r="2" fill="#059669"/>
+      <text x="1680" y="30" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#52525B" letter-spacing="1.6">TAILWIND V4</text>      <circle cx="1760" cy="26.5" r="2" fill="#059669"/>
+      <text x="1840" y="30" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#52525B" letter-spacing="1.6">ZUSTAND</text>      <circle cx="1920" cy="26.5" r="2" fill="#059669"/>
+      <text x="2000" y="30" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#52525B" letter-spacing="1.6">TANSTACK QUERY</text>      <circle cx="2080" cy="26.5" r="2" fill="#059669"/>
+      <text x="2160" y="30" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#52525B" letter-spacing="1.6">VERCEL AI SDK</text>      <circle cx="2240" cy="26.5" r="2" fill="#059669"/>
+      <text x="2320" y="30" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#52525B" letter-spacing="1.6">OPENROUTER</text>      <circle cx="2400" cy="26.5" r="2" fill="#059669"/>
+    </g>
+  </defs>
+  <g clip-path="url(#mqClip)">
+    <rect width="1200" height="52" fill="#F8F8F6"/>
+    <line x1="0" y1="0.5" x2="1200" y2="0.5" stroke="#DCDCD6" stroke-width="1"/>
+    <line x1="0" y1="51.5" x2="1200" y2="51.5" stroke="#DCDCD6" stroke-width="1"/>
+    <g>
+      <use href="#mqRow" x="0" y="0"/>
+      <use href="#mqRow" x="2400" y="0"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-2400 0" dur="38s" repeatCount="indefinite"/>
+    </g>
+    <rect x="0" y="1" width="96" height="50" fill="url(#mqFadeL)"/>
+    <rect x="1104" y="1" width="96" height="50" fill="url(#mqFadeR)"/>
+  </g>
+</svg>

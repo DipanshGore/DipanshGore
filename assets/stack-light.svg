@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="402" viewBox="0 0 1200 402" fill="none" role="img" aria-label="Technical skills matrix across 7 categories">
+  
+  <rect x="0.5" y="0.5" width="1199" height="401" rx="3" fill="#FFFFFF" stroke="#DCDCD6" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1199" height="46" fill="#F2F2EE"/>
+  <line x1="0" y1="46" x2="1200" y2="46" stroke="#DCDCD6" stroke-width="1"/>
+  <text x="48" y="28" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#71717A" letter-spacing="2">NO.</text>
+  <text x="108" y="28" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#71717A" letter-spacing="2">DOMAIN</text>
+  <text x="356" y="28" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#71717A" letter-spacing="2">PRODUCTION TECHNOLOGIES</text>
+  <text x="1152" y="28" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#047857" letter-spacing="2">07 CATEGORIES</text>
+  <line x1="324" y1="0" x2="324" y2="402" stroke="#E8E8E2" stroke-width="1"/>
+  <text x="48" y="76" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11" font-weight="600" fill="#047857" letter-spacing="1.2">01</text>
+  <text x="108" y="76" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11" font-weight="700" fill="#09090B" letter-spacing="1.4">LANGUAGES</text>
+  <text x="356" y="76" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="400" fill="#52525B">JavaScript (ES6+)  ·  TypeScript  ·  Python</text>
+  <line x1="0" y1="96" x2="1200" y2="96" stroke="#E8E8E2" stroke-width="1"/>
+  <text x="48" y="126" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11" font-weight="600" fill="#047857" letter-spacing="1.2">02</text>
+  <text x="108" y="126" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11" font-weight="700" fill="#09090B" letter-spacing="1.4">FRONTEND</text>
+  <text x="356" y="126" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="400" fill="#52525B">React 19  ·  Next.js 16 (App Router, Turbopack)  ·  HTML5  ·  CSS3</text>
+  <line x1="0" y1="146" x2="1200" y2="146" stroke="#E8E8E2" stroke-width="1"/>
+  <text x="48" y="176" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11" font-weight="600" fill="#047857" letter-spacing="1.2">03</text>
+  <text x="108" y="176" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11" font-weight="700" fill="#09090B" letter-spacing="1.4">BACKEND</text>
+  <text x="356" y="176" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="400" fill="#52525B">Node.js  ·  Express.js  ·  RESTful APIs  ·  WebSockets (Socket.io)  ·  JWT Auth  ·  RBAC  ·  Razorpay  ·  Multer</text>
+  <line x1="0" y1="196" x2="1200" y2="196" stroke="#E8E8E2" stroke-width="1"/>
+  <text x="48" y="226" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11" font-weight="600" fill="#047857" letter-spacing="1.2">04</text>
+  <text x="108" y="226" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11" font-weight="700" fill="#09090B" letter-spacing="1.4">DATABASES &amp; ORM</text>
+  <text x="356" y="226" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="400" fill="#52525B">Prisma ORM  ·  Mongoose  ·  MongoDB  ·  MongoDB Atlas  ·  PostgreSQL  ·  SQLite</text>
+  <line x1="0" y1="246" x2="1200" y2="246" stroke="#E8E8E2" stroke-width="1"/>
+  <text x="48" y="276" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11" font-weight="600" fill="#047857" letter-spacing="1.2">05</text>
+  <text x="108" y="276" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11" font-weight="700" fill="#09090B" letter-spacing="1.4">STYLING &amp; UI</text>
+  <text x="356" y="276" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="400" fill="#52525B">Tailwind CSS v4  ·  Material UI  ·  Bootstrap  ·  Responsive Design  ·  Framer Motion</text>
+  <line x1="0" y1="296" x2="1200" y2="296" stroke="#E8E8E2" stroke-width="1"/>
+  <text x="48" y="326" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11" font-weight="600" fill="#047857" letter-spacing="1.2">06</text>
+  <text x="108" y="326" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11" font-weight="700" fill="#09090B" letter-spacing="1.4">STATE &amp; ARCHITECTURE</text>
+  <text x="356" y="326" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="400" fill="#52525B">Zustand  ·  TanStack React Query  ·  React Hooks  ·  Context API  ·  Optimistic UI Updates</text>
+  <line x1="0" y1="346" x2="1200" y2="346" stroke="#E8E8E2" stroke-width="1"/>
+  <text x="48" y="376" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11" font-weight="600" fill="#047857" letter-spacing="1.2">07</text>
+  <text x="108" y="376" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11" font-weight="700" fill="#09090B" letter-spacing="1.4">AI &amp; DEV TOOLS</text>
+  <text x="356" y="376" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="400" fill="#52525B">Vercel AI SDK  ·  OpenRouter (GPT-4o-mini)  ·  Cloudinary  ·  Git  ·  GitHub  ·  CI/CD  ·  Vercel  ·  Render  ·  Postman  ·  Vite</text>
+</svg>
